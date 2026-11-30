@@ -77,8 +77,6 @@ git clone https://github.com/epettersenv-commits/Llanquihue-Tour-App-V3
 
 5. **Semana 5:** ejecuta `Main.java` del paquete `cl.agencia.turismo.app`. Requiere la carpeta `data` con `personas.csv` en la raíz del proyecto.
 
-También se puede ejecutar desde la terminal, en la raíz del proyecto:
-
 ---
 
 **Repositorio GitHub:** https://github.com/epettersenv-commits/Llanquihue-Tour-App-V3
